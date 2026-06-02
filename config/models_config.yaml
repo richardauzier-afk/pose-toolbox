@@ -1,0 +1,23 @@
+defaults:
+  device: cpu
+  output_format: csv
+  confidence_threshold: 0.3
+models:
+  mediapipe:
+    params:
+      model_path: models/mediapipe/pose_landmarker.task
+      num_poses: 1
+      fps_hint: 30
+      min_detection_confidence: 0.5
+      min_pose_presence_confidence: 0.5
+      min_tracking_confidence: 0.5
+      output_segmentation_masks: false
+
+  yolov8_pose:
+    params:
+      model_path: models/yolo/yolov8n-pose.pt
+      conf: 0.25
+
+  movenet:
+    params:
+      model_name: movenet_thunder

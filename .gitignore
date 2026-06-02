@@ -1,0 +1,78 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Conda
+.conda/
+conda-meta/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local test outputs
+data/output/*
+!data/output/.gitkeep
+
+# Local input videos
+# Remova estas linhas se quiser versionar vídeos pequenos de exemplo
+# data/input/*
+# !data/input/.gitkeep
+data/input/*
+!data/input/.gitkeep
+# Model weights / binaries
+models/**/*.pth
+models/**/*.pt
+models/**/*.pb
+models/**/*.onnx
+models/**/*.h5
+models/**/*.weights
+models/**/*.caffemodel
+models/**/*.task
+*.pth
+*.pt
+*.pb
+*.onnx
+*.h5
+*.weights
+*.caffemodel
+*.task
+
+# Temporary downloads / archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Notebook and misc caches
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Optional local validation artifacts
+*.csv
+*.npy
